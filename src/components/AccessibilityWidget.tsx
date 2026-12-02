@@ -45,7 +45,7 @@ export function AccessibilityWidget() {
   }, [open]);
 
   return (
-    <div ref={wrapperRef} className="fixed bottom-5 right-5 z-50">
+    <div ref={wrapperRef} className="fixed bottom-16 right-5 z-50">
       {open && (
         <div
           role="dialog"

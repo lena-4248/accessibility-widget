@@ -28,7 +28,7 @@ export function BackToTop() {
       type="button"
       onClick={handleClick}
       aria-label="Back to top"
-      className={`fixed bottom-5 left-5 z-50 flex h-11 w-11 items-center justify-center rounded-full shadow-lg transition-all 
+      className={`fixed bottom-16 left-5 z-50 flex h-11 w-11 items-center justify-center rounded-full shadow-lg transition-all 
         ${settings.darkTheme ? 'bg-white text-neutral-900' : 'bg-neutral-900 text-white'
       } ${visible
           ? 'translate-y-0 opacity-100'
