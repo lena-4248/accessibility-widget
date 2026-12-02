@@ -1,0 +1,16 @@
+.a11y-no-motion,
+.a11y-no-motion * {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+.a11y-dyslexia,
+.a11y-dyslexia * {
+  font-family: Verdana, Tahoma, sans-serif !important;
+  letter-spacing: 0.02em !important;
+}
+
+.a11y-underline-links a {
+  text-decoration: underline !important;
+}
